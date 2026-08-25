@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>TIJARIYA — Brochure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page{ size:210mm 297mm; margin:0; }
+  *{ box-sizing:border-box; margin:0; padding:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  html,body{ background:#ccc; }
+  body{ font-family:'Work Sans', sans-serif; color:#15130f; }
+
+  :root{
+    --ink:#15130f;
+    --ink-2:#1e1b15;
+    --sand:#d9c9a6;
+    --sand-light:#efe6d3;
+    --paper:#f7f2e6;
+    --orange:#e07b24;
+    --orange-dim:#b8611b;
+    --rust:#9a4420;
+    --steel:#4a4e52;
+    --steel-light:#8b8f92;
+    --white:#fdfbf6;
+  }
+
+  .page{
+    width:210mm; height:297mm;
+    position:relative;
+    overflow:hidden;
+    background:var(--paper);
+    page-break-after:always;
+  }
+  .page:last-child{ page-break-after:auto; }
+
+  img{ display:block; width:100%; height:100%; object-fit:cover; }
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:10.5px;
+    color:var(--orange-dim);
+    font-weight:600;
+  }
+  h1,h2,h3{ font-family:'Oswald', sans-serif; text-transform:uppercase; letter-spacing:.01em; color:var(--ink); }
+  .band{
+    display:inline-block;
+    background:var(--orange);
+    color:var(--white);
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    font-weight:600;
+    letter-spacing:.03em;
+    padding:9px 22px;
+    font-size:19px;
+  }
+  .num{ font-family:'IBM Plex Mono', monospace; font-weight:600; }
+  p{ font-size:11.3px; line-height:1.62; color:var(--steel); }
+  .pageno{
+    position:absolute; left:16mm; bottom:10mm;
+    font-family:'IBM Plex Mono', monospace; font-size:10px; color:var(--steel-light);
+  }
+  .pageno b{ color:var(--ink); }
+
+  /* ---------- PAGE 1 : COVER ---------- */
+  .cover{ position:relative; }
+  .cover .bg{ position:absolute; inset:0; }
+  .cover .bg img{ width:100%; height:100%; object-fit:cover; }
+  .cover .scrim{
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(21,19,15,.15) 0%, rgba(21,19,15,.35) 45%, rgba(21,19,15,.94) 82%);
+  }
+  .cover .badge{
+    position:absolute; top:14mm; left:0;
+    background:var(--white);
+    padding:9mm 11mm 9mm 14mm;
+    clip-path:polygon(0 0, 100% 0, 78% 100%, 0 65%);
+    width:78mm; height:42mm;
+    overflow:hidden;
+  }
+  .cover .badge img{ width:56mm; height:auto; object-fit:contain; transform:scale(1.15); }
+  .cover .content{
+    position:absolute; left:16mm; right:16mm; bottom:16mm;
+  }
+  .cover .eyebrow{ color:var(--orange); font-size:12px; margin-bottom:10px; }
+  .cover h1{
+    color:var(--white); font-size:40px; line-height:1.55; font-weight:600;
+    max-width:150mm; margin-bottom:16mm;
+  }
+  .cover h1 .hl{ background:var(--orange); color:var(--ink); padding:3px 8px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+  .cover .contact{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    border-top:1px solid rgba(255,255,255,.25); padding-top:8mm;
+  }
+  .cover .contact .label{
+    font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:.12em;
+    font-size:11px; color:var(--orange); margin-bottom:6px;
+  }
+  .cover .contact .row{ color:var(--sand-light); font-size:12.5px; line-height:1.9; }
+  .cover .contact .row b{ color:var(--white); }
+
+  /* ---------- PAGE 2 : SOMMAIRE ---------- */
+  .p2-top{ padding:16mm 16mm 0; display:flex; gap:14mm; }
+  .p2-top .band{ font-size:22px; padding:11px 24px; align-self:flex-start; }
+  .p2-sub{ font-family:'Oswald', sans-serif; text-transform:uppercase; color:var(--sand); font-weight:600; font-size:18px; line-height:1.35; }
+  .p2-intro p{ font-size:11.5px; }
+  .p2-photo{ position:absolute; left:0; top:88mm; width:120mm; height:170mm; }
+  .p2-toc{
+    position:absolute; right:0; top:120mm; width:112mm; min-height:138mm;
+    background:var(--orange); padding:11mm 12mm;
+  }
+  .toc-item{ display:flex; gap:10mm; margin-bottom:9mm; }
+  .toc-item .n{
+    font-family:'IBM Plex Mono', monospace; font-weight:600; color:var(--ink);
+    background:rgba(255,255,255,.55); width:9mm; height:9mm; min-width:9mm;
+    display:flex; align-items:center; justify-content:center; font-size:13px;
+  }
+  .toc-item h3{ font-size:15px; color:var(--ink); margin-bottom:3px; }
+  .toc-item p{ font-size:10.6px; color:var(--ink-2); line-height:1.4; }
+
+  /* ---------- PAGE 3 : ENTREPRISE ---------- */
+  .p3-imgs{ display:flex; height:88mm; }
+  .p3-imgs div{ flex:1; }
+  .p3-body{ display:flex; gap:12mm; padding:12mm 16mm 0; }
+  .p3-left{ flex:1.15; }
+  .p3-left .band{ margin-bottom:8mm; }
+  .p3-left p{ margin-bottom:8px; }
+  .checklist{ margin-top:10mm; }
+  .check-item{ display:flex; gap:9px; align-items:flex-start; margin-bottom:9mm; }
+  .check-item .c{
+    width:8mm; height:8mm; min-width:8mm; border-radius:50%; border:1.4px solid var(--orange);
+    display:flex; align-items:center; justify-content:center; color:var(--orange); font-size:11px; font-weight:700;
+  }
+  .check-item h3{ font-size:13px; margin-bottom:2px; }
+  .check-item p{ font-size:10.5px; margin:0; }
+  .p3-right{ flex:.8; background:var(--ink); color:var(--white); padding:11mm 10mm; align-self:flex-start; }
+  .p3-right h3{ color:var(--white); font-size:17px; margin-bottom:2mm; border-bottom:2px solid var(--orange); display:inline-block; padding-bottom:5px; }
+  .kpi{ margin-top:9mm; }
+  .kpi .val{ font-family:'IBM Plex Mono', monospace; color:var(--orange); font-size:24px; font-weight:600; }
+  .kpi .lbl{ font-size:10.5px; color:var(--sand-light); text-transform:uppercase; letter-spacing:.06em; }
+  .kpi + .kpi{ margin-top:8mm; }
+
+  /* ---------- PAGE 4 : SERVICES ---------- */
+  .p4-banner{ height:58mm; }
+  .p4-head{ padding:10mm 16mm 0; }
+  .p4-head .band{ font-size:22px; }
+  .svc-grid{ display:grid; grid-template-columns:1fr 1fr; gap:8mm; padding:9mm 16mm 0; }
+  .svc-card{ display:flex; gap:6mm; }
+  .svc-card img{ width:26mm; height:26mm; min-width:26mm; object-fit:cover; }
+  .svc-card .n{ font-family:'IBM Plex Mono', monospace; color:var(--orange-dim); font-size:11px; font-weight:700; }
+  .svc-card h3{ font-size:14px; margin:2px 0 3px; }
+  .svc-card p{ font-size:10.3px; margin-bottom:4px; }
+  .svc-card .tag{
+    display:inline-block; font-family:'IBM Plex Mono', monospace; font-size:9px; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--rust); border:1px solid var(--rust); padding:2px 7px;
+  }
+  .p4-quote{
+    margin:20mm 16mm 0;
+    background:var(--ink); color:var(--white); padding:11mm 13mm;
+  }
+  .p4-quote p{ font-family:'Oswald', sans-serif; text-transform:uppercase; color:var(--white); font-size:22px; line-height:1.3; font-weight:600; }
+  .p4-quote p span{ color:var(--orange); }
+
+  /* ---------- PAGE 5 : VALEURS ---------- */
+  .p5-head{ padding:16mm 16mm 0; }
+  .p5-head .band{ font-size:22px; margin-bottom:6mm; }
+  .p5-head p{ max-width:150mm; font-size:11.5px; }
+  .val-row{ display:flex; align-items:stretch; gap:0; height:70mm; margin-top:8mm; }
+  .val-row.rev{ flex-direction:row-reverse; }
+  .val-row .vimg{ width:78mm; }
+  .val-row .vtext{ flex:1; padding:10mm 13mm; display:flex; flex-direction:column; justify-content:center; }
+  .val-row .idx{ font-family:'IBM Plex Mono', monospace; color:var(--orange-dim); font-size:12px; font-weight:700; margin-bottom:4px; }
+  .val-row h3{ font-size:19px; margin-bottom:6px; }
+  .val-row p{ font-size:11.3px; max-width:96mm; }
+
+  /* ---------- PAGE 6 : PARC D'ENGINS ---------- */
+  .p6-banner{ height:64mm; position:relative; }
+  .p6-banner .band{ position:absolute; left:16mm; bottom:-6mm; font-size:22px; }
+  .p6-intro{ padding:14mm 16mm 0; }
+  .p6-intro p{ max-width:150mm; }
+  .fleet-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; padding:8mm 16mm 0; }
+  .fleet-item{ }
+  .fleet-item .fimg{ height:38mm; position:relative; }
+  .fleet-item .n{
+    position:absolute; top:4mm; left:4mm; background:var(--orange); color:var(--white);
+    font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:11px; width:7mm; height:7mm;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .fleet-item .cap{ padding-top:3mm; }
+  .fleet-item .cap .eb{ font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:.08em; font-size:8.6px; color:var(--rust); }
+  .fleet-item .cap h3{ font-size:12px; margin-top:2px; }
+  .p6-quote{
+    margin:16mm 16mm 0;
+    background:var(--orange); color:var(--white); padding:9mm 13mm;
+  }
+  .p6-quote p{ font-family:'Oswald', sans-serif; text-transform:uppercase; color:var(--white); font-size:18px; line-height:1.3; font-weight:600; }
+
+  /* ---------- PAGE 7 : REFERENCES ---------- */
+  .p7-top{ height:98mm; position:relative; }
+  .p7-top .bg{ position:absolute; inset:0; }
+  .p7-top .scrim{ position:absolute; inset:0; background:linear-gradient(90deg, rgba(21,19,15,.55) 0%, rgba(21,19,15,.05) 55%); }
+  .p7-panel{
+    position:absolute; left:0; top:14mm; width:118mm;
+    background:var(--orange); padding:9mm 11mm;
+  }
+  .p7-panel .band{ background:var(--white); color:var(--ink); font-size:22px; margin-bottom:6mm; }
+  .p7-panel p{ color:var(--ink-2); font-size:12px; line-height:1.5; }
+  .refs-list{ padding:12mm 16mm 0; }
+  .ref-row{ display:flex; gap:8mm; align-items:stretch; margin-bottom:8mm; }
+  .ref-row .rimg{ width:44mm; height:32mm; min-width:44mm; }
+  .ref-row .rtext{ flex:1; border-bottom:1px solid var(--sand); padding-bottom:8mm; }
+  .ref-row .num{ font-size:10.5px; color:var(--orange-dim); }
+  .ref-row h3{ font-size:16px; margin:2px 0 2px; }
+  .ref-row .loc{ font-family:'IBM Plex Mono', monospace; font-size:9.5px; color:var(--steel-light); text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
+  .ref-row p{ font-size:10.8px; }
+
+  /* ---------- PAGE 8 : BACK COVER ---------- */
+  .back{ background:var(--ink); color:var(--white); display:flex; flex-direction:column; align-items:center; justify-content:center; position:relative; }
+  .back .badge{ background:var(--white); padding:8mm 12mm; margin-bottom:16mm; line-height:0; overflow:hidden; }
+  .back .badge img{ width:60mm; height:auto; object-fit:contain; transform:scale(1.15); }
+  .back h2{ color:var(--white); font-size:26px; text-align:center; max-width:130mm; line-height:1.3; margin-bottom:10mm; }
+  .back .cta{
+    font-family:'Oswald', sans-serif; text-transform:uppercase; font-weight:600; letter-spacing:.04em;
+    background:var(--orange); color:var(--white); padding:10px 26px; font-size:13px; margin-bottom:20mm;
+  }
+  .back .grid{ display:grid; grid-template-columns:1fr 1fr; gap:9mm 20mm; }
+  .back .item .label{ font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:.1em; font-size:9.5px; color:var(--orange); margin-bottom:4px; }
+  .back .item .val{ font-size:12.5px; color:var(--sand-light); }
+  .back .foot{ position:absolute; bottom:12mm; left:0; right:0; text-align:center; font-family:'IBM Plex Mono', monospace; font-size:9.5px; color:var(--steel-light); }
+
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 — COVER -->
+<div class="page cover">
+  <div class="bg"><img src="assets/chantier-autoroute.jpg" alt=""></div>
+  <div class="scrim"></div>
+  <div class="badge"><img src="assets/logo.jpg" alt="TIJARIYA"></div>
+  <div class="content">
+    <div class="eyebrow">BTP — Travaux publics — Terrassement</div>
+    <h1>On prépare le terrain,<br><span class="hl">vous construisez</span><br>l'avenir.</h1>
+    <div class="contact">
+      <div>
+        <div class="label">Nous contacter</div>
+        <div class="row"><b>+222 26 00 26 92</b><br>lemine@tijariya.mr</div>
+      </div>
+      <div style="text-align:right;">
+        <div class="label">Localisation</div>
+        <div class="row"><b>Nouakchott</b><br>Mauritanie</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 — SOMMAIRE -->
+<div class="page">
+  <div class="p2-top">
+    <div class="band">SOMMAIRE</div>
+    <div class="p2-sub">Plus de 10 ans<br>au service du terrain.</div>
+  </div>
+  <div class="p2-intro" style="padding:8mm 16mm 0; max-width:120mm;">
+    <p>Depuis sa création en 2014, TIJARIYA intervient sur les chantiers de bâtiment et travaux publics en Mauritanie, avec le terrassement comme cœur de métier : préparation de plateformes, déblai-remblai, nivellement et ouverture de pistes. Notre force tient à la conduite directe des travaux, portée par une équipe qui connaît le sol mauritanien et un parc d'engins mobilisable sur tout le territoire.</p>
+  </div>
+  <div class="p2-photo"><img src="assets/engin-excavatrice.jpg" alt=""></div>
+  <div class="p2-toc">
+    <div class="toc-item">
+      <div class="n">01</div>
+      <div><h3>L'entreprise</h3><p>Une structure mauritanienne agile, à taille humaine.</p></div>
+    </div>
+    <div class="toc-item">
+      <div class="n">02</div>
+      <div><h3>Nos services</h3><p>Terrassement, travaux publics, VRD et location d'engins.</p></div>
+    </div>
+    <div class="toc-item">
+      <div class="n">03</div>
+      <div><h3>Nos valeurs</h3><p>Connaissance du terrain, délais tenus, équipe engagée.</p></div>
+    </div>
+    <div class="toc-item">
+      <div class="n">04</div>
+      <div><h3>Parc d'engins</h3><p>Des machines entretenues, prêtes à partir en chantier.</p></div>
+    </div>
+    <div class="toc-item">
+      <div class="n">05</div>
+      <div><h3>Références</h3><p>Des chantiers exigeants, sur des terrains variés.</p></div>
+    </div>
+  </div>
+  <div class="pageno"><b>02</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 3 — ENTREPRISE -->
+<div class="page">
+  <div class="p3-imgs">
+    <div><img src="assets/chantier-terrassement.jpg" alt=""></div>
+    <div><img src="assets/engin-chargeuse.jpg" alt=""></div>
+  </div>
+  <div class="p3-body">
+    <div class="p3-left">
+      <div class="band">L'entreprise</div>
+      <p>Depuis sa création en 2014, TIJARIYA intervient sur les chantiers de bâtiment et travaux publics en Mauritanie, avec le terrassement comme cœur de métier : préparation de plateformes, déblai-remblai, nivellement et ouverture de pistes.</p>
+      <p>Plus de dix ans après nos premiers chantiers, nous restons une structure à taille humaine — assez agile pour s'adapter à chaque site, assez expérimentée pour tenir les délais des projets publics et institutionnels.</p>
+      <div class="checklist">
+        <div class="check-item">
+          <div class="c">✓</div>
+          <div><h3>Connaissance du terrain</h3><p>Une équipe qui connaît le sable, la latérite et la roche du sol mauritanien.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="c">✓</div>
+          <div><h3>Exécution directe</h3><p>Nos propres équipes et notre propre matériel, du premier coup de lame au dernier réglage.</p></div>
+        </div>
+        <div class="check-item">
+          <div class="c">✓</div>
+          <div><h3>Mobilisation rapide</h3><p>Un parc d'engins mobilisable sur tout le territoire, de Nouakchott aux régions de l'intérieur.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="p3-right">
+      <h3>Chiffres clés</h3>
+      <div class="kpi"><div class="val">2014</div><div class="lbl">Année de création</div></div>
+      <div class="kpi"><div class="val">10+</div><div class="lbl">Ans d'expérience</div></div>
+      <div class="kpi"><div class="val">NKC</div><div class="lbl">Basée à Nouakchott</div></div>
+      <div class="kpi"><div class="val">100%</div><div class="lbl">Mauritanie — zone d'intervention</div></div>
+    </div>
+  </div>
+  <div class="pageno"><b>03</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 4 — SERVICES -->
+<div class="page">
+  <div class="p4-banner"><img src="assets/fleet-convoy.jpg" alt=""></div>
+  <div class="p4-head">
+    <div class="band">Nos services</div>
+    <p style="margin-top:6mm; max-width:150mm;">Quatre métiers complémentaires, mobilisés seuls ou combinés selon la nature du chantier.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <img src="assets/engin-excavatrice.jpg" alt="">
+      <div>
+        <div class="n">01</div>
+        <h3>Terrassement</h3>
+        <p>Déblai, remblai, nivellement et préparation de plateformes pour projets industriels, institutionnels et résidentiels.</p>
+        <div class="tag">Cœur de métier</div>
+      </div>
+    </div>
+    <div class="svc-card">
+      <img src="assets/chantier-autoroute.jpg" alt="">
+      <div>
+        <div class="n">02</div>
+        <h3>Travaux publics</h3>
+        <p>Ouverture, construction et réhabilitation de pistes et de routes en terrain désertique et semi-urbain.</p>
+        <div class="tag">Pistes &amp; routes</div>
+      </div>
+    </div>
+    <div class="svc-card">
+      <img src="assets/materiaux-gravillon.jpg" alt="">
+      <div>
+        <div class="n">03</div>
+        <h3>VRD &amp; aménagement</h3>
+        <p>Voirie et réseaux divers, canalisations, plateformes pour grands sites.</p>
+        <div class="tag">Grands sites</div>
+      </div>
+    </div>
+    <div class="svc-card">
+      <img src="assets/fleet-grader.jpg" alt="">
+      <div>
+        <div class="n">04</div>
+        <h3>Location d'engins</h3>
+        <p>Mise à disposition de niveleuses, chargeuses, grues mobiles et compacteurs, avec opérateurs qualifiés.</p>
+        <div class="tag">Avec opérateurs</div>
+      </div>
+    </div>
+  </div>
+  <div class="p4-quote"><p>Tenir la cote. <span>Tenir le délai.</span></p></div>
+  <div class="pageno" style="color:var(--steel-light);"><b>04</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 5 — VALEURS -->
+<div class="page">
+  <div class="p5-head">
+    <div class="band">Nos valeurs</div>
+    <p style="margin-top:6mm;">Trois principes qui ne changent pas d'un chantier à l'autre, quelle que soit la nature du terrain.</p>
+  </div>
+  <div class="val-row">
+    <div class="vimg"><img src="assets/engin-excavatrice.jpg" alt=""></div>
+    <div class="vtext">
+      <div class="idx">01</div>
+      <h3>Connaissance du terrain</h3>
+      <p>Sable, latérite, roche : plus de dix ans à adapter la méthode et les engins à la nature réelle du sol mauritanien.</p>
+    </div>
+  </div>
+  <div class="val-row rev">
+    <div class="vimg"><img src="assets/fleet-grader.jpg" alt=""></div>
+    <div class="vtext">
+      <div class="idx">02</div>
+      <h3>Engagement sur les délais</h3>
+      <p>Les chantiers institutionnels et publics imposent un calendrier serré — nous mobilisons le matériel en conséquence.</p>
+    </div>
+  </div>
+  <div class="val-row">
+    <div class="vimg"><img src="assets/fleet-convoy.jpg" alt=""></div>
+    <div class="vtext">
+      <div class="idx">03</div>
+      <h3>Structure à taille humaine</h3>
+      <p>Une équipe directement impliquée sur site, avec une ligne de contact courte entre le chantier et la décision.</p>
+    </div>
+  </div>
+  <div class="pageno"><b>05</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 6 — PARC D'ENGINS -->
+<div class="page">
+  <div class="p6-banner">
+    <img src="assets/chantier-terrassement.jpg" alt="">
+    <div class="band">Parc d'engins</div>
+  </div>
+  <div class="p6-intro">
+    <p>Niveleuses, grues mobiles, chargeuses et compacteurs — un parc entretenu et disponible pour intervenir rapidement, où que soit le site.</p>
+  </div>
+  <div class="fleet-grid">
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/fleet-convoy.jpg" alt=""><div class="n">1</div></div>
+      <div class="cap"><div class="eb">Mobilisation chantier</div><h3>Grue mobile, chargeuse et bulldozer en convoi</h3></div>
+    </div>
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/fleet-grader.jpg" alt=""><div class="n">2</div></div>
+      <div class="cap"><div class="eb">Nivellement</div><h3>Niveleuse John Deere</h3></div>
+    </div>
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/chantier-terrassement.jpg" alt=""><div class="n">3</div></div>
+      <div class="cap"><div class="eb">Compactage</div><h3>Chantier en cours de préparation</h3></div>
+    </div>
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/engin-excavatrice.jpg" alt=""><div class="n">4</div></div>
+      <div class="cap"><div class="eb">Terrassement</div><h3>Excavatrice en action</h3></div>
+    </div>
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/engin-chargeuse.jpg" alt=""><div class="n">5</div></div>
+      <div class="cap"><div class="eb">Chargement</div><h3>Chargeuse sur pile de matériaux</h3></div>
+    </div>
+    <div class="fleet-item">
+      <div class="fimg"><img src="assets/materiaux-gravillon.jpg" alt=""><div class="n">6</div></div>
+      <div class="cap"><div class="eb">Matériaux</div><h3>Gravillon concassé</h3></div>
+    </div>
+  </div>
+  <div class="p6-quote"><p>Des engins prêts à partir, où que soit le site.</p></div>
+  <div class="pageno"><b>06</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 7 — REFERENCES -->
+<div class="page">
+  <div class="p7-top">
+    <div class="bg"><img src="assets/chantier-autoroute.jpg" alt=""></div>
+    <div class="scrim"></div>
+    <div class="p7-panel">
+      <div class="band">Références</div>
+      <p>TIJARIYA intervient sur des chantiers exigeants à travers la Mauritanie — des projets qui exigent la même rigueur : tenir la cote, tenir le délai.</p>
+    </div>
+  </div>
+  <div class="refs-list">
+    <div class="ref-row">
+      <div class="rimg"><img src="assets/hero-dunes.jpg" alt=""></div>
+      <div class="rtext">
+        <div class="num">Réf. 01</div>
+        <h3>Terrassement</h3>
+        <div class="loc">Nouakchott, Mauritanie</div>
+        <p>Terrassement complet et préparation de plateforme sur un terrain dunaire à Nouakchott — nivellement et stabilisation du sol pour une assise solide avant les travaux de génie civil.</p>
+      </div>
+    </div>
+    <div class="ref-row">
+      <div class="rimg"><img src="assets/chantier-terrassement.jpg" alt=""></div>
+      <div class="rtext">
+        <div class="num">Réf. 02</div>
+        <h3>Route</h3>
+        <div class="loc">Mauritanie</div>
+        <p>Terrassement d'une infrastructure routière mené de bout en bout : décapage, réglage de plateforme et compactage, livrés dans le respect des délais du programme.</p>
+      </div>
+    </div>
+    <div class="ref-row" style="margin-bottom:0;">
+      <div class="rimg"><img src="assets/chantier-autoroute.jpg" alt=""></div>
+      <div class="rtext" style="border-bottom:none;">
+        <div class="num">Réf. 03</div>
+        <h3>Route</h3>
+        <div class="loc">Mauritanie</div>
+        <p>Terrassement et préparation de plateforme pour une route en zone désertique : décapage, nivellement et compactage du terrain, pour une base solide avant les travaux de revêtement.</p>
+      </div>
+    </div>
+  </div>
+  <div class="pageno"><b>07</b> · TIJARIYA</div>
+</div>
+
+<!-- PAGE 8 — BACK COVER -->
+<div class="page back">
+  <div class="badge"><img src="assets/logo.jpg" alt="TIJARIYA"></div>
+  <h2>Un projet de terrassement à préparer ?</h2>
+  <div class="cta">Demander un devis</div>
+  <div class="grid">
+    <div class="item"><div class="label">Téléphone / WhatsApp</div><div class="val">+222 26 00 26 92</div></div>
+    <div class="item"><div class="label">Email</div><div class="val">lemine@tijariya.mr</div></div>
+    <div class="item"><div class="label">Localisation</div><div class="val">Nouakchott, Mauritanie</div></div>
+    <div class="item"><div class="label">Depuis</div><div class="val">2014 — plus de 10 ans de chantiers</div></div>
+  </div>
+  <div class="foot">© 2026 TIJARIYA · BTP · Travaux publics · Terrassement · Nouakchott, Mauritanie</div>
+</div>
+
+</body>
+</html>
