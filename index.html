@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIJARIYA — BTP · Travaux Publics · Terrassement</title>
+<meta name="description" content="TIJARIYA — Entreprise mauritanienne de BTP, travaux publics et terrassement depuis 2014. Nouakchott, Mauritanie.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#15130f">
+<link rel="canonical" href="https://www.tijariya.mr/">
+<!-- TODO: replace https://www.tijariya.mr/ above and in the og:url / JSON-LD below once the real domain is live -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2315130f'/%3E%3Cpath d='M14 20h36v8H36v22h-8V28H14z' fill='%23e07b24'/%3E%3C/svg%3E">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TIJARIYA">
+<meta property="og:title" content="TIJARIYA — BTP · Travaux Publics · Terrassement">
+<meta property="og:description" content="Entreprise mauritanienne de BTP, travaux publics et terrassement depuis 2014. Nouakchott, Mauritanie.">
+<meta property="og:image" content="https://www.tijariya.mr/assets/hero-dunes.jpg">
+<meta property="og:url" content="https://www.tijariya.mr/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TIJARIYA — BTP · Travaux Publics · Terrassement">
+<meta name="twitter:description" content="Entreprise mauritanienne de BTP, travaux publics et terrassement depuis 2014. Nouakchott, Mauritanie.">
+<meta name="twitter:image" content="https://www.tijariya.mr/assets/hero-dunes.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "TIJARIYA",
+  "description": "Entreprise mauritanienne de BTP, travaux publics et terrassement depuis 2014.",
+  "image": "https://www.tijariya.mr/assets/hero-dunes.jpg",
+  "telephone": "+222 26 00 26 92",
+  "email": "lemine@tijariya.mr",
+  "foundingDate": "2014",
+  "url": "https://www.tijariya.mr/",
+  "areaServed": "Mauritanie",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nouakchott",
+    "addressCountry": "MR"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --ink:#15130f;
+  --ink-2:#1e1b15;
+  --sand:#d9c9a6;
+  --sand-light:#efe6d3;
+  --paper:#f7f2e6;
+  --orange:#e07b24;
+  --orange-dim:#b8611b;
+  --rust:#9a4420;
+  --steel:#4a4e52;
+  --steel-light:#8b8f92;
+  --white:#faf7f0;
+  --line: rgba(250,247,240,0.14);
+  --line-dark: rgba(21,19,15,0.14);
+  --shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Work Sans', sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+}
+
+h1,h2,h3,h4{
+  font-family:'Oswald', sans-serif;
+  text-transform:uppercase;
+  letter-spacing:0.02em;
+  font-weight:600;
+  line-height:1.08;
+}
+
+.eyebrow{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--orange);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:500;
+}
+.eyebrow::before{
+  content:'';
+  width:22px;
+  height:2px;
+  background:var(--orange);
+  display:inline-block;
+}
+
+a{color:inherit; text-decoration:none;}
+img{display:block; max-width:100%;}
+.wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+
+:focus-visible{
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+/* ---------- Blade-cut divider (signature element) ---------- */
+.blade-cut{
+  position:relative;
+  height:64px;
+  width:100%;
+  display:block;
+}
+.blade-cut svg{width:100%; height:100%; display:block;}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;
+  top:0; left:0; right:0;
+  z-index:100;
+  background:rgba(21,19,15,0.0);
+  transition:background .35s ease, box-shadow .35s ease, backdrop-filter .35s ease;
+}
+header.scrolled{
+  background:rgba(21,19,15,0.92);
+  backdrop-filter: blur(6px);
+  box-shadow:0 8px 24px rgba(0,0,0,0.25);
+}
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 32px;
+  max-width:1180px;
+  margin:0 auto;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand img{
+  height:40px; width:40px;
+  border-radius:6px;
+  object-fit:cover;
+  border:1.5px solid rgba(224,123,36,0.6);
+}
+.brand-text{
+  font-family:'Oswald', sans-serif;
+  color:var(--white);
+  font-weight:700;
+  font-size:19px;
+  letter-spacing:0.06em;
+}
+.brand-text span{color:var(--orange);}
+.navlinks{
+  display:flex;
+  gap:34px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+}
+.navlinks a{
+  color:var(--sand);
+  position:relative;
+  padding:6px 0;
+  transition:color .2s ease;
+}
+.navlinks a:hover{color:var(--white);}
+.navlinks a::after{
+  content:'';
+  position:absolute; left:0; bottom:0;
+  width:0; height:2px; background:var(--orange);
+  transition:width .25s ease;
+}
+.navlinks a:hover::after{width:100%;}
+.nav-cta{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  letter-spacing:0.06em;
+  color:var(--ink);
+  background:var(--orange);
+  padding:10px 18px;
+  border-radius:2px;
+  font-weight:600;
+  white-space:nowrap;
+}
+.nav-cta:hover{background:var(--white);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:flex-end;
+  background:var(--ink);
+  overflow:hidden;
+}
+.hero-media{
+  position:absolute; inset:0;
+  z-index:0;
+}
+.hero-media img{
+  width:100%; height:100%; object-fit:cover;
+  opacity:0.55;
+  transform:scale(1.06);
+  animation:heroZoom 18s ease-out forwards;
+}
+@keyframes heroZoom{
+  from{transform:scale(1.12);}
+  to{transform:scale(1);}
+}
+.hero-media::after{
+  content:'';
+  position:absolute; inset:0;
+  background:
+    linear-gradient(180deg, rgba(21,19,15,0.55) 0%, rgba(21,19,15,0.35) 32%, rgba(21,19,15,0.88) 82%, var(--ink) 100%);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:180px 32px 0;
+  max-width:1180px;
+  margin:0 auto;
+}
+.hero-content .eyebrow{
+  color:var(--orange);
+  animation:fadeUp .8s ease-out .1s backwards;
+}
+.hero h1{
+  color:var(--white);
+  font-size:clamp(42px, 7vw, 92px);
+  margin-top:18px;
+  max-width:900px;
+  animation:fadeUp .9s ease-out .28s backwards;
+}
+.hero h1 em{
+  font-style:normal;
+  color:var(--orange);
+}
+.hero-sub{
+  margin-top:24px;
+  max-width:520px;
+  color:var(--sand);
+  font-size:17px;
+  animation:fadeUp .9s ease-out .46s backwards;
+}
+.hero-actions{
+  margin-top:36px;
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+  animation:fadeUp .9s ease-out .6s backwards;
+}
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(18px);}
+  to{opacity:1; transform:translateY(0);}
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size:13px;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  font-weight:600;
+  padding:15px 26px;
+  border-radius:2px;
+  border:1.5px solid transparent;
+  transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+}
+.btn-solid{
+  background:var(--orange);
+  color:var(--ink);
+}
+.btn-solid:hover{background:var(--white); transform:translateY(-2px);}
+.btn-ghost{
+  border-color:var(--line);
+  color:var(--white);
+}
+.btn-ghost:hover{border-color:var(--orange); color:var(--orange); transform:translateY(-2px);}
+
+/* ---------- Dataplate stat strip ---------- */
+.plate-strip{
+  position:relative;
+  z-index:2;
+  margin-top:72px;
+  border-top:1px solid var(--line);
+  padding:0;
+}
+.plate-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+}
+.plate{
+  position:relative;
+  padding:26px 28px 30px;
+  border-right:1px solid var(--line);
+}
+.plate:last-child{border-right:none;}
+.plate::before, .plate::after{
+  content:'';
+  position:absolute;
+  width:5px; height:5px;
+  border-radius:50%;
+  background:var(--steel-light);
+  opacity:.55;
+}
+.plate::before{top:10px; left:10px;}
+.plate::after{bottom:10px; right:10px;}
+.plate-num{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:clamp(26px,3vw,34px);
+  color:var(--orange);
+  font-weight:600;
+}
+.plate-label{
+  margin-top:6px;
+  font-size:12.5px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--sand);
+  font-family:'IBM Plex Mono', monospace;
+}
+
+/* ---------- Section basics ---------- */
+section{
+  position:relative;
+  padding:120px 0;
+}
+.section-dark{background:var(--ink); color:var(--white);}
+.section-dark .eyebrow{color:var(--orange);}
+.section-sand{background:var(--sand-light);}
+.section-paper{background:var(--paper);}
+
+.section-head{
+  max-width:640px;
+  margin-bottom:64px;
+}
+.section-head h2{
+  font-size:clamp(30px, 4vw, 46px);
+  margin-top:16px;
+}
+.section-head p{
+  margin-top:18px;
+  font-size:16.5px;
+  color:var(--steel);
+  max-width:560px;
+}
+.section-dark .section-head p{color:var(--sand);}
+
+/* ---------- About ---------- */
+.about-grid{
+  display:grid;
+  grid-template-columns:1.1fr 0.9fr;
+  gap:64px;
+  align-items:start;
+}
+.about-text p{margin-bottom:18px; color:var(--steel); font-size:16.5px;}
+.about-text p:first-of-type{
+  font-size:19px;
+  color:var(--ink);
+  font-weight:500;
+}
+.about-figures{
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  border:1px solid var(--line-dark);
+  background:var(--paper);
+}
+.about-figure{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  padding:20px 26px;
+  border-bottom:1px solid var(--line-dark);
+}
+.about-figure:last-child{border-bottom:none;}
+.about-figure .fig-label{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:13px;
+  text-transform:uppercase;
+  letter-spacing:0.05em;
+  color:var(--steel);
+}
+.about-figure .fig-value{
+  font-family:'Oswald', sans-serif;
+  font-size:20px;
+  color:var(--rust);
+  font-weight:600;
+}
+
+/* ---------- Services ---------- */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+.service-card{
+  background:var(--ink);
+  padding:38px 28px 34px;
+  min-height:260px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:background .25s ease;
+}
+.service-card:hover{background:var(--ink-2);}
+.service-index{
+  font-family:'IBM Plex Mono', monospace;
+  color:var(--steel-light);
+  font-size:13px;
+  letter-spacing:0.06em;
+}
+.service-card h3{
+  color:var(--white);
+  font-size:21px;
+  margin-top:38px;
+}
+.service-card p{
+  margin-top:12px;
+  color:var(--sand);
+  font-size:14.5px;
+  line-height:1.55;
+}
+.service-card .tag{
+  margin-top:20px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size:11.5px;
+  color:var(--orange);
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+}
+
+/* ---------- Fleet ---------- */
+.fleet-grid{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:22px;
+}
+.fleet-main{
+  position:relative;
+  overflow:hidden;
+  min-height:520px;
+}
+.fleet-side{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+}
+.fleet-item{
+  position:relative;
+  overflow:hidden;
+  min-height:249px;
+}
+.fleet-main img, .fleet-item img{
+  width:100%; height:100%;
+  object-fit:cover;
+  position:absolute; inset:0;
+  transition:transform .6s ease;
+}
+.fleet-main:hover img, .fleet-item:hover img{transform:scale(1.05);}
+.fleet-cap{
+  position:absolute;
+  left:0; right:0; bottom:0;
+  z-index:2;
+  padding:22px 24px;
+  background:linear-gradient(0deg, rgba(21,19,15,0.92) 0%, rgba(21,19,15,0) 100%);
+  color:var(--white);
+}
+.fleet-cap .cap-eyebrow{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:11px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--orange);
+}
+.fleet-cap .cap-title{
+  font-family:'Oswald', sans-serif;
+  font-size:19px;
+  margin-top:4px;
+  text-transform:none;
+  letter-spacing:0;
+}
+
+/* ---------- Materials / machines gallery ---------- */
+.materials-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:22px;
+  margin-top:22px;
+}
+.materials-grid .fleet-item{min-height:230px;}
+
+/* ---------- Projects / References ---------- */
+.projects{
+  display:flex;
+  flex-direction:column;
+}
+.project-row{
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  border-top:1px solid var(--line-dark);
+}
+.project-row:last-child{border-bottom:1px solid var(--line-dark);}
+.project-media{
+  position:relative;
+  min-height:340px;
+  overflow:hidden;
+}
+.project-media img{
+  width:100%; height:100%; object-fit:cover;
+  position:absolute; inset:0;
+}
+.project-info{
+  padding:48px 56px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.project-row:nth-child(even) .project-media{order:2;}
+.project-num{
+  font-family:'IBM Plex Mono', monospace;
+  color:var(--orange);
+  font-size:13px;
+  letter-spacing:0.08em;
+}
+.project-info h3{
+  font-size:clamp(24px,3vw,32px);
+  margin-top:14px;
+  color:var(--ink);
+}
+.project-info .project-loc{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  color:var(--rust);
+  text-transform:uppercase;
+  letter-spacing:0.05em;
+  margin-top:10px;
+}
+.project-info p{
+  margin-top:16px;
+  color:var(--steel);
+  font-size:15.5px;
+  max-width:440px;
+}
+
+/* ---------- Values ---------- */
+.values-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:40px;
+}
+.value-item{
+  border-top:2px solid var(--orange);
+  padding-top:20px;
+}
+.value-item h3{
+  font-size:19px;
+  color:var(--ink);
+}
+.value-item p{
+  margin-top:12px;
+  color:var(--steel);
+  font-size:15px;
+}
+
+/* ---------- Contact ---------- */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:64px;
+  align-items:center;
+}
+.contact-list{
+  margin-top:36px;
+  display:flex;
+  flex-direction:column;
+  gap:0;
+}
+.contact-row{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+}
+.contact-row:first-child{border-top:1px solid var(--line);}
+.contact-icon{
+  width:38px; height:38px;
+  border:1.5px solid var(--orange);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  color:var(--orange);
+}
+.contact-label{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:11.5px;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:var(--steel-light);
+}
+.contact-value{
+  font-family:'Oswald', sans-serif;
+  font-size:19px;
+  color:var(--white);
+  margin-top:2px;
+}
+.contact-value a:hover{color:var(--orange);}
+.contact-card{
+  background:var(--ink-2);
+  border:1px solid var(--line);
+  padding:48px;
+}
+.contact-card h3{
+  color:var(--white);
+  font-size:24px;
+}
+.contact-card p{
+  color:var(--sand);
+  margin-top:14px;
+  font-size:15px;
+}
+.contact-card .btn{margin-top:28px; width:100%; justify-content:center;}
+
+/* ---------- Footer ---------- */
+footer{
+  background:var(--ink);
+  color:var(--sand);
+  padding:44px 0 28px;
+  border-top:1px solid var(--line);
+}
+.footer-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:18px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  letter-spacing:0.03em;
+}
+.footer-brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-family:'Oswald', sans-serif;
+  color:var(--white);
+  font-size:16px;
+  text-transform:uppercase;
+}
+.footer-brand img{height:26px; width:26px; border-radius:4px;}
+
+/* ---------- Language toggle ---------- */
+.lang-toggle{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12px;
+  letter-spacing:0.06em;
+  color:var(--sand);
+  border:1px solid var(--line);
+  border-radius:2px;
+  padding:8px 12px;
+  background:transparent;
+  cursor:pointer;
+  transition:color .2s ease, border-color .2s ease;
+}
+.lang-toggle:hover{color:var(--white); border-color:var(--orange);}
+
+/* ---------- Mobile menu ---------- */
+.menu-btn{
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  gap:5px;
+  width:32px;
+  height:24px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  padding:0;
+  z-index:101;
+}
+.menu-btn span{
+  display:block;
+  width:100%; height:2px;
+  background:var(--white);
+  transition:transform .25s ease, opacity .25s ease;
+}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-btn.open span:nth-child(2){opacity:0;}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-drawer{
+  position:fixed;
+  inset:0;
+  z-index:99;
+  background:rgba(21,19,15,0.98);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:28px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .3s ease;
+}
+.mobile-drawer.open{opacity:1; pointer-events:auto;}
+.mobile-drawer a{
+  font-family:'Oswald', sans-serif;
+  text-transform:uppercase;
+  letter-spacing:0.04em;
+  font-size:24px;
+  color:var(--white);
+}
+.mobile-drawer a:hover{color:var(--orange);}
+.mobile-drawer .nav-cta{margin-top:10px;}
+.mobile-drawer .lang-toggle{margin-top:6px;}
+
+/* ---------- Contact form ---------- */
+.contact-form{margin-top:24px; display:flex; flex-direction:column; gap:14px;}
+.contact-form label{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:11.5px;
+  text-transform:uppercase;
+  letter-spacing:0.06em;
+  color:var(--sand);
+  margin-bottom:6px;
+  display:block;
+}
+.contact-form input, .contact-form textarea{
+  width:100%;
+  background:var(--ink);
+  border:1px solid var(--line);
+  color:var(--white);
+  font-family:'Work Sans', sans-serif;
+  font-size:14.5px;
+  padding:12px 14px;
+  border-radius:2px;
+  transition:border-color .2s ease;
+}
+.contact-form input:focus, .contact-form textarea:focus{
+  outline:none;
+  border-color:var(--orange);
+}
+.contact-form textarea{resize:vertical; min-height:90px;}
+.form-note{font-size:12.5px; color:var(--steel-light); margin-top:4px;}
+.form-status{font-size:13.5px; margin-top:4px; display:none;}
+.form-status.success{display:block; color:#7fce8c;}
+.form-status.error{display:block; color:#e07b6a;}
+
+/* ---------- WhatsApp button ---------- */
+.btn-whatsapp{background:#25D366; color:#0b1a10;}
+.btn-whatsapp:hover{background:#1ebc5a; color:#0b1a10;}
+
+/* ---------- Map link ---------- */
+.map-link{
+  margin-top:18px;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-family:'IBM Plex Mono', monospace;
+  font-size:12.5px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--orange);
+  border-bottom:1px solid transparent;
+}
+.map-link:hover{border-bottom-color:var(--orange);}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px){
+  .navlinks{display:none;}
+  .menu-btn{display:flex;}
+  #langToggle{display:none;}
+  .about-grid{grid-template-columns:1fr; gap:40px;}
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .fleet-grid{grid-template-columns:1fr;}
+  .fleet-main{min-height:300px;}
+  .materials-grid{grid-template-columns:1fr;}
+  .project-row{grid-template-columns:1fr;}
+  .project-row:nth-child(even) .project-media{order:0;}
+  .project-media{min-height:260px;}
+  .project-info{padding:36px 28px;}
+  .values-grid{grid-template-columns:1fr; gap:32px;}
+  .contact-grid{grid-template-columns:1fr; gap:40px;}
+  .plate-grid{grid-template-columns:repeat(2,1fr);}
+  .plate:nth-child(2){border-right:none;}
+}
+@media (max-width: 560px){
+  .wrap{padding:0 20px;}
+  .nav{padding:16px 20px;}
+  .hero-content{padding:150px 20px 0;}
+  section{padding:80px 0;}
+  .services-grid{grid-template-columns:1fr;}
+  .plate-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="nav">
+    <div class="brand">
+      <img src="assets/logo.jpg" alt="Logo TIJARIYA">
+      <div class="brand-text">TIJARIYA<span>.</span></div>
+    </div>
+    <nav class="navlinks">
+      <a href="#apropos" data-i18n="nav.apropos">Société</a>
+      <a href="#services" data-i18n="nav.services">Domaines</a>
+      <a href="#parc" data-i18n="nav.parc">Parc matériel</a>
+      <a href="#references" data-i18n="nav.references">Références</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Changer de langue / Switch language">FR / EN</button>
+      <a class="nav-cta" href="tel:+22226002692">+222 26 00 26 92</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="#apropos" data-i18n="nav.apropos">Société</a>
+  <a href="#services" data-i18n="nav.services">Domaines</a>
+  <a href="#parc" data-i18n="nav.parc">Parc matériel</a>
+  <a href="#references" data-i18n="nav.references">Références</a>
+  <a href="#contact" data-i18n="nav.contact">Contact</a>
+  <a class="nav-cta" href="tel:+22226002692">+222 26 00 26 92</a>
+  <button class="lang-toggle" id="langToggleMobile" type="button" aria-label="Changer de langue / Switch language">FR / EN</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media">
+    <img src="assets/hero-dunes.jpg" alt="Site de terrassement TIJARIYA dans le désert mauritanien">
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow" data-i18n="hero.eyebrow">BTP — Travaux Publics — Terrassement</div>
+    <h1 data-i18n-html="hero.title">On prépare<br>le terrain, <em>vous&nbsp;construisez</em><br>l'avenir.</h1>
+    <p class="hero-sub" data-i18n="hero.sub">TIJARIYA conçoit et exécute les travaux de terrassement et d'infrastructure qui précèdent chaque grand chantier en Mauritanie — du déblai au dernier passage de compacteur.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-solid" data-i18n="hero.cta1">Demander un devis</a>
+      <a href="#references" class="btn btn-ghost" data-i18n="hero.cta2">Voir nos chantiers</a>
+    </div>
+  </div>
+
+  <div class="plate-strip wrap" style="max-width:1180px; margin-left:auto; margin-right:auto;">
+    <div class="plate-grid">
+      <div class="plate">
+        <div class="plate-num">2014</div>
+        <div class="plate-label" data-i18n="plate.year">Année de création</div>
+      </div>
+      <div class="plate">
+        <div class="plate-num">10+</div>
+        <div class="plate-label" data-i18n="plate.exp">Ans d'expérience</div>
+      </div>
+      <div class="plate">
+        <div class="plate-num">NKC</div>
+        <div class="plate-label" data-i18n="plate.base">Basée à Nouakchott</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLADE CUT -->
+<div class="blade-cut" style="background:var(--ink);">
+  <svg viewBox="0 0 1200 64" preserveAspectRatio="none">
+    <polygon points="0,64 1200,64 1200,8 0,56" fill="#efe6d3"></polygon>
+  </svg>
+</div>
+
+<!-- ABOUT -->
+<section class="section-sand" id="apropos">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--rust);" data-i18n="about.eyebrow">La société</div>
+      <h2 data-i18n="about.h2">Une entreprise mauritanienne bâtie sur le terrain</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p data-i18n="about.p1">Depuis sa création en 2014, TIJARIYA intervient sur les chantiers de bâtiment et travaux publics en Mauritanie, avec le terrassement comme cœur de métier : préparation de plateformes, déblai-remblai, nivellement et ouverture de pistes.</p>
+        <p data-i18n="about.p2">Notre force tient à la conduite directe des travaux : une équipe qui connaît le sable, la latérite et la roche du sol mauritanien, et un parc d'engins mobilisable sur tout le territoire, de Nouakchott aux régions de l'intérieur.</p>
+        <p data-i18n="about.p3">Plus de dix ans après nos premiers chantiers, nous restons une structure à taille humaine — assez agile pour s'adapter à chaque site, assez expérimentée pour tenir les délais des projets publics et institutionnels.</p>
+      </div>
+      <div class="about-figures">
+        <div class="about-figure">
+          <span class="fig-label" data-i18n="about.fig.secteur">Secteur</span>
+          <span class="fig-value" data-i18n="about.fig.secteurVal">BTP · TP · Terrassement</span>
+        </div>
+        <div class="about-figure">
+          <span class="fig-label" data-i18n="about.fig.creation">Création</span>
+          <span class="fig-value">2014</span>
+        </div>
+        <div class="about-figure">
+          <span class="fig-label" data-i18n="about.fig.experience">Expérience</span>
+          <span class="fig-value" data-i18n="about.fig.experienceVal">Plus de 10 ans</span>
+        </div>
+        <div class="about-figure">
+          <span class="fig-label" data-i18n="about.fig.zone">Zone d'intervention</span>
+          <span class="fig-value" data-i18n="about.fig.zoneVal">Mauritanie</span>
+        </div>
+        <div class="about-figure">
+          <span class="fig-label" data-i18n="about.fig.refs">Références majeures</span>
+          <span class="fig-value" data-i18n="about.fig.refsVal">Sites universitaires, aéroportuaires et autoroutiers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section-dark" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="services.eyebrow">Domaines d'intervention</div>
+      <h2 data-i18n="services.h2">Du premier coup de lame au dernier réglage</h2>
+      <p data-i18n="services.p">Quatre métiers complémentaires, mobilisés seuls ou combinés selon la nature du chantier.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-index">01</span>
+        <div>
+          <h3 data-i18n="services.s1.h3">Terrassement</h3>
+          <p data-i18n="services.s1.p">Déblai, remblai, nivellement et préparation de plateformes pour projets industriels, institutionnels et résidentiels.</p>
+          <div class="tag" data-i18n="services.s1.tag">Cœur de métier</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <span class="service-index">02</span>
+        <div>
+          <h3 data-i18n="services.s2.h3">Travaux publics</h3>
+          <p data-i18n="services.s2.p">Ouverture, construction et réhabilitation de pistes et de routes en terrain désertique et semi-urbain.</p>
+          <div class="tag" data-i18n="services.s2.tag">Pistes &amp; routes</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <span class="service-index">03</span>
+        <div>
+          <h3 data-i18n="services.s3.h3">VRD &amp; aménagement</h3>
+          <p data-i18n="services.s3.p">Voirie et réseaux divers, canalisations, plateformes de sites universitaires, aéroportuaires et industriels.</p>
+          <div class="tag" data-i18n="services.s3.tag">Grands sites</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <span class="service-index">04</span>
+        <div>
+          <h3 data-i18n="services.s4.h3">Location d'engins</h3>
+          <p data-i18n="services.s4.p">Mise à disposition de niveleuses, chargeuses, grues mobiles et compacteurs, avec opérateurs qualifiés.</p>
+          <div class="tag" data-i18n="services.s4.tag">Avec opérateurs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="section-paper" id="parc">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--rust);" data-i18n="fleet.eyebrow">Parc matériel</div>
+      <h2 data-i18n="fleet.h2">Des engins prêts à partir en chantier</h2>
+      <p data-i18n="fleet.p">Niveleuses, grues mobiles, chargeuses et compacteurs — un parc entretenu et disponible pour intervenir rapidement, où que soit le site.</p>
+    </div>
+    <div class="fleet-grid">
+      <div class="fleet-main">
+        <img src="assets/fleet-convoy.jpg" loading="lazy" alt="Convoi d'engins TIJARIYA : grue mobile Zoomlion, chargeuse et bulldozer sur route">
+        <div class="fleet-cap">
+          <div class="cap-eyebrow" data-i18n="fleet.f1.eyebrow">Mobilisation chantier</div>
+          <div class="cap-title" data-i18n="fleet.f1.title">Grue mobile, chargeuse et bulldozer en convoi</div>
+        </div>
+      </div>
+      <div class="fleet-side">
+        <div class="fleet-item">
+          <img src="assets/fleet-grader.jpg" loading="lazy" alt="Niveleuse John Deere sur chantier de terrassement">
+          <div class="fleet-cap">
+            <div class="cap-eyebrow" data-i18n="fleet.f2.eyebrow">Nivellement</div>
+            <div class="cap-title" data-i18n="fleet.f2.title">Niveleuse John Deere</div>
+          </div>
+        </div>
+        <div class="fleet-item">
+          <img src="assets/chantier-terrassement.jpg" loading="lazy" alt="Compacteur sur chantier de terrassement TIJARIYA">
+          <div class="fleet-cap">
+            <div class="cap-eyebrow" data-i18n="fleet.f3.eyebrow">Compactage</div>
+            <div class="cap-title" data-i18n="fleet.f3.title">Chantier en cours de préparation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="materials-grid">
+      <div class="fleet-item">
+        <img src="assets/engin-excavatrice.jpg" loading="lazy" alt="Excavatrice sur tas de gravier sur chantier">
+        <div class="fleet-cap">
+          <div class="cap-eyebrow" data-i18n="fleet.f4.eyebrow">Terrassement</div>
+          <div class="cap-title" data-i18n="fleet.f4.title">Excavatrice en action</div>
+        </div>
+      </div>
+      <div class="fleet-item">
+        <img src="assets/engin-chargeuse.jpg" loading="lazy" alt="Chargeuse sur pile de matériaux sur chantier">
+        <div class="fleet-cap">
+          <div class="cap-eyebrow" data-i18n="fleet.f5.eyebrow">Chargement</div>
+          <div class="cap-title" data-i18n="fleet.f5.title">Chargeuse sur pile de matériaux</div>
+        </div>
+      </div>
+      <div class="fleet-item">
+        <img src="assets/materiaux-gravillon.jpg" loading="lazy" alt="Gros plan sur des matériaux de construction : gravillon concassé">
+        <div class="fleet-cap">
+          <div class="cap-eyebrow" data-i18n="fleet.f6.eyebrow">Matériaux</div>
+          <div class="cap-title" data-i18n="fleet.f6.title">Gravillon concassé</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLADE CUT reverse -->
+<div class="blade-cut" style="background:var(--paper);">
+  <svg viewBox="0 0 1200 64" preserveAspectRatio="none">
+    <polygon points="0,8 1200,56 1200,64 0,64" fill="#15130f"></polygon>
+  </svg>
+</div>
+
+<!-- PROJECTS / REFERENCES -->
+<section class="section-dark" id="references" style="padding-top:0;">
+  <div class="wrap" style="margin-bottom:64px; padding-top:100px;">
+    <div class="section-head" style="margin-bottom:0;">
+      <div class="eyebrow" data-i18n="refs.eyebrow">Références</div>
+      <h2 data-i18n="refs.h2">Trois chantiers, trois terrains différents</h2>
+      <p data-i18n="refs.p">Des projets qui exigent la même rigueur : tenir la cote, tenir le délai.</p>
+    </div>
+  </div>
+  <div class="projects">
+    <div class="project-row">
+      <div class="project-media">
+        <img src="assets/hero-dunes.jpg" loading="lazy" alt="Travaux de terrassement sur site universitaire à Nouakchott">
+      </div>
+      <div class="project-info" style="background:var(--ink);">
+        <span class="project-num">Réf. 01</span>
+        <h3 style="color:var(--white);" data-i18n="refs.r1.h3">Site universitaire</h3>
+        <div class="project-loc" data-i18n="refs.r1.loc">Nouakchott, Mauritanie</div>
+        <p style="color:var(--sand);" data-i18n="refs.r1.p">Travaux de terrassement et de préparation de plateforme sur un site universitaire, en zone de dunes — nivellement et stabilisation du terrain avant les travaux de génie civil.</p>
+      </div>
+    </div>
+    <div class="project-row">
+      <div class="project-media">
+        <img src="assets/chantier-terrassement.jpg" loading="lazy" alt="Travaux de terrassement sur infrastructure aéroportuaire en Mauritanie">
+      </div>
+      <div class="project-info" style="background:var(--ink);">
+        <span class="project-num">Réf. 02</span>
+        <h3 style="color:var(--white);" data-i18n="refs.r2.h3">Infrastructure aéroportuaire</h3>
+        <div class="project-loc" data-i18n="refs.r2.loc">Mauritanie</div>
+        <p style="color:var(--sand);" data-i18n="refs.r2.p">Travaux de terrassement sur infrastructure aéroportuaire : décapage, réglage de plateforme et compactage, réalisés dans les délais du programme.</p>
+      </div>
+    </div>
+    <div class="project-row">
+      <div class="project-media">
+        <img src="assets/chantier-autoroute.jpg" loading="lazy" alt="Chantier de construction routière en zone désertique : niveleuse, compacteur et équipe topographique">
+      </div>
+      <div class="project-info" style="background:var(--ink);">
+        <span class="project-num">Réf. 03</span>
+        <h3 style="color:var(--white);" data-i18n="refs.r3.h3">Autoroute</h3>
+        <div class="project-loc" data-i18n="refs.r3.loc">Mauritanie</div>
+        <p style="color:var(--sand);" data-i18n="refs.r3.p">Terrassement et préparation de plateforme pour un axe routier en zone désertique — nivellement et stabilisation du terrain avant les travaux de revêtement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section-sand">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--rust);" data-i18n="values.eyebrow">Notre approche</div>
+      <h2 data-i18n="values.h2">Ce qui ne change pas d'un chantier à l'autre</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-item">
+        <h3 data-i18n="values.v1.h3">Connaissance du terrain</h3>
+        <p data-i18n="values.v1.p">Sable, latérite, roche : plus de dix ans à adapter la méthode et les engins à la nature réelle du sol mauritanien.</p>
+      </div>
+      <div class="value-item">
+        <h3 data-i18n="values.v2.h3">Engagement sur les délais</h3>
+        <p data-i18n="values.v2.p">Les chantiers institutionnels et publics imposent un calendrier serré — nous mobilisons le matériel en conséquence.</p>
+      </div>
+      <div class="value-item">
+        <h3 data-i18n="values.v3.h3">Structure à taille humaine</h3>
+        <p data-i18n="values.v3.p">Une équipe directement impliquée sur site, avec une ligne de contact courte entre le chantier et la décision.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section-dark" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <div class="eyebrow" data-i18n="contact.eyebrow">Contact</div>
+        <h2 style="margin-top:16px; font-size:clamp(28px,3.6vw,42px);" data-i18n-html="contact.h2">Un projet de terrassement<br>à préparer ?</h2>
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <div class="contact-label" data-i18n="contact.phone">Téléphone</div>
+              <div class="contact-value"><a href="tel:+22226002692">+222 26 00 26 92</a></div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-3.8 7.6 8.5 8.5 0 0 1-9.8-.7L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 12.3-7.6 8.38 8.38 0 0 1 4.5 6.9z"/></svg>
+            </span>
+            <div>
+              <div class="contact-label">WhatsApp</div>
+              <div class="contact-value"><a href="https://wa.me/22226002692" target="_blank" rel="noopener">+222 26 00 26 92</a></div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            </span>
+            <div>
+              <div class="contact-label" data-i18n="contact.email">Email</div>
+              <div class="contact-value"><a href="mailto:lemine@tijariya.mr">lemine@tijariya.mr</a></div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <div class="contact-label" data-i18n="contact.location">Localisation</div>
+              <div class="contact-value" data-i18n="contact.locationVal">Nouakchott, Mauritanie</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3v4M8 3v4M2 11h20"/></svg>
+            </span>
+            <div>
+              <div class="contact-label" data-i18n="contact.since">Depuis</div>
+              <div class="contact-value" data-i18n="contact.sinceVal">2014 — plus de 10 ans de chantiers</div>
+            </div>
+          </div>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=TIJARIYA+Nouakchott+Mauritanie" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="contact.mapLink">Voir sur Google Maps</span>
+        </a>
+      </div>
+      <div class="contact-card">
+        <h3 data-i18n="contact.card.h3">Demandez votre devis</h3>
+        <p data-i18n="contact.card.p">Décrivez-nous le site et la nature des travaux — nous revenons vers vous avec une estimation et les engins nécessaires.</p>
+        <form class="contact-form" id="quoteForm" action="https://formsubmit.co/lemine@tijariya.mr" method="POST">
+          <input type="hidden" name="_subject" value="Nouvelle demande de devis — site TIJARIYA">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div>
+            <label for="qName" data-i18n="contact.form.name">Nom / Société</label>
+            <input type="text" id="qName" name="Nom" required>
+          </div>
+          <div>
+            <label for="qPhone" data-i18n="contact.form.phone">Téléphone</label>
+            <input type="tel" id="qPhone" name="Téléphone" required>
+          </div>
+          <div>
+            <label for="qMsg" data-i18n="contact.form.message">Nature du projet / site</label>
+            <textarea id="qMsg" name="Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid" data-i18n="contact.form.submit">Envoyer la demande</button>
+          <p class="form-note" data-i18n="contact.form.note">Réponse par téléphone ou WhatsApp sous 24h ouvrées.</p>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+        <a class="btn btn-whatsapp" href="https://wa.me/22226002692" target="_blank" rel="noopener" data-i18n="contact.whatsappBtn">Écrire sur WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="footer-brand">
+      <img src="assets/logo.jpg" alt="Logo TIJARIYA">
+      <span data-i18n="footer.brand">TIJARIYA — BTP · TP · Terrassement</span>
+    </div>
+    <div style="display:flex; gap:18px; flex-wrap:wrap; align-items:center;">
+      <a href="mailto:lemine@tijariya.mr">lemine@tijariya.mr</a>
+      <a href="https://wa.me/22226002692" target="_blank" rel="noopener">WhatsApp</a>
+      <span data-i18n="footer.copy">© 2026 TIJARIYA · Nouakchott, Mauritanie</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ---------- Header scroll state ---------- */
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  });
+
+  /* ---------- Mobile menu ---------- */
+  const menuBtn = document.getElementById('menuBtn');
+  const drawer = document.getElementById('mobileDrawer');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = drawer.classList.toggle('open');
+    menuBtn.classList.toggle('open', isOpen);
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    drawer.classList.remove('open');
+    menuBtn.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }));
+
+  /* ---------- FR / EN translations ---------- */
+  const translations = {
+    fr: {}, // French is the markup's default content; no lookup needed when switching back to fr
+    en: {
+      'nav.apropos':'Company','nav.services':'Services','nav.parc':'Equipment fleet','nav.references':'References','nav.contact':'Contact',
+      'hero.eyebrow':'Construction — Public Works — Earthworks',
+      'hero.title':'We prepare<br>the ground, <em>you build</em><br>the future.',
+      'hero.sub':'TIJARIYA designs and executes the earthworks and infrastructure works that precede every major construction project in Mauritania — from excavation to the last pass of the compactor.',
+      'hero.cta1':'Request a quote','hero.cta2':'See our projects',
+      'plate.year':'Year founded','plate.exp':'Years of experience','plate.base':'Based in Nouakchott',
+      'about.eyebrow':'The company','about.h2':'A Mauritanian company built on the ground',
+      'about.p1':'Since its founding in 2014, TIJARIYA has worked on building and public works projects across Mauritania, with earthworks as its core business: platform preparation, cut-and-fill, grading and track opening.',
+      'about.p2':'Our strength lies in direct execution of the works: a team that knows the sand, laterite and rock of Mauritanian soil, and a fleet of equipment that can be mobilized anywhere in the country, from Nouakchott to the inland regions.',
+      'about.p3':'More than ten years after our first projects, we remain a human-scale structure — agile enough to adapt to every site, experienced enough to meet the deadlines of public and institutional projects.',
+      'about.fig.secteur':'Sector','about.fig.secteurVal':'Construction · Public works · Earthworks',
+      'about.fig.creation':'Founded','about.fig.experience':'Experience','about.fig.experienceVal':'Over 10 years',
+      'about.fig.zone':'Area of operation','about.fig.zoneVal':'Mauritania',
+      'about.fig.refs':'Major references','about.fig.refsVal':'University, airport and highway sites',
+      'services.eyebrow':'Areas of expertise','services.h2':'From the first blade pass to the last grading',
+      'services.p':'Four complementary trades, deployed alone or combined depending on the nature of the site.',
+      'services.s1.h3':'Earthworks','services.s1.p':'Cut, fill, grading and platform preparation for industrial, institutional and residential projects.','services.s1.tag':'Core business',
+      'services.s2.h3':'Public works','services.s2.p':'Opening, construction and rehabilitation of tracks and roads in desert and semi-urban terrain.','services.s2.tag':'Tracks & roads',
+      'services.s3.h3':'Roads, utilities & site works','services.s3.p':'Roads and utility networks, pipelines, platforms for university, airport and industrial sites.','services.s3.tag':'Major sites',
+      'services.s4.h3':'Equipment rental','services.s4.p':'Provision of graders, loaders, mobile cranes and compactors, with qualified operators.','services.s4.tag':'With operators',
+      'fleet.eyebrow':'Equipment fleet','fleet.h2':'Machines ready to head to the site',
+      'fleet.p':'Graders, mobile cranes, loaders and compactors — a maintained fleet available to respond quickly, wherever the site is.',
+      'fleet.f1.eyebrow':'Site mobilization','fleet.f1.title':'Mobile crane, loader and bulldozer in convoy',
+      'fleet.f2.eyebrow':'Grading','fleet.f2.title':'John Deere grader',
+      'fleet.f3.eyebrow':'Compacting','fleet.f3.title':'Site under preparation',
+      'fleet.f4.eyebrow':'Earthworks','fleet.f4.title':'Excavator at work',
+      'fleet.f5.eyebrow':'Loading','fleet.f5.title':'Loader on a pile of materials',
+      'fleet.f6.eyebrow':'Materials','fleet.f6.title':'Crushed gravel',
+      'refs.eyebrow':'References','refs.h2':'Three projects, three different terrains','refs.p':'Projects that demand the same rigor: hold the grade, hold the schedule.',
+      'refs.r1.h3':'University site','refs.r1.loc':'Nouakchott, Mauritania',
+      'refs.r1.p':'Earthworks and platform preparation on a university site, in a dune area — grading and ground stabilization ahead of civil engineering works.',
+      'refs.r2.h3':'Airport infrastructure','refs.r2.loc':'Mauritania',
+      'refs.r2.p':'Earthworks on airport infrastructure: stripping, platform grading and compacting, completed within the program schedule.',
+      'refs.r3.h3':'Highway','refs.r3.loc':'Mauritania',
+      'refs.r3.p':'Earthworks and platform preparation for a road in desert terrain — grading and ground stabilization ahead of surfacing works.',
+      'values.eyebrow':'Our approach','values.h2':'What stays the same from one site to the next',
+      'values.v1.h3':'Ground knowledge','values.v1.p':'Sand, laterite, rock: more than ten years adapting method and equipment to the real nature of Mauritanian soil.',
+      'values.v2.h3':'Commitment to deadlines','values.v2.p':'Institutional and public projects impose a tight schedule — we mobilize equipment accordingly.',
+      'values.v3.h3':'Human-scale structure','values.v3.p':'A team directly involved on site, with a short line between the worksite and the decision.',
+      'contact.eyebrow':'Contact','contact.h2':'An earthworks project<br>to prepare?',
+      'contact.phone':'Phone','contact.email':'Email',
+      'contact.location':'Location','contact.locationVal':'Nouakchott, Mauritania',
+      'contact.since':'Since','contact.sinceVal':'2014 — over 10 years of projects',
+      'contact.mapLink':'View on Google Maps',
+      'contact.card.h3':'Request your quote','contact.card.p':'Describe the site and the nature of the works — we will get back to you with an estimate and the equipment needed.',
+      'contact.form.name':'Name / Company','contact.form.phone':'Phone','contact.form.message':'Nature of project / site',
+      'contact.form.submit':'Send request','contact.form.note':'Reply by phone or WhatsApp within 24 business hours.',
+      'contact.form.sending':'Sending...','contact.form.success':'Thank you, your request has been received. We will contact you shortly.','contact.form.error':'Sending failed. Please call us or write on WhatsApp.',
+      'contact.whatsappBtn':'Write on WhatsApp',
+      'footer.brand':'TIJARIYA — Construction · Public works · Earthworks','footer.copy':'© 2026 TIJARIYA · Nouakchott, Mauritania'
+    }
+  };
+
+  const originalContent = { text: new Map(), html: new Map() };
+  document.querySelectorAll('[data-i18n]').forEach(el => originalContent.text.set(el, el.textContent));
+  document.querySelectorAll('[data-i18n-html]').forEach(el => originalContent.html.set(el, el.innerHTML));
+
+  function applyLang(lang){
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      el.textContent = lang === 'fr' ? originalContent.text.get(el) : (translations.en[key] ?? originalContent.text.get(el));
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      el.innerHTML = lang === 'fr' ? originalContent.html.get(el) : (translations.en[key] ?? originalContent.html.get(el));
+    });
+    localStorage.setItem('tijariya_lang', lang);
+  }
+
+  function toggleLang(){
+    const current = document.documentElement.lang === 'en' ? 'en' : 'fr';
+    applyLang(current === 'fr' ? 'en' : 'fr');
+  }
+  document.getElementById('langToggle').addEventListener('click', toggleLang);
+  document.getElementById('langToggleMobile').addEventListener('click', toggleLang);
+
+  const savedLang = localStorage.getItem('tijariya_lang');
+  if (savedLang === 'en') applyLang('en');
+
+  /* ---------- Contact form (AJAX via FormSubmit) ---------- */
+  const quoteForm = document.getElementById('quoteForm');
+  const formStatus = document.getElementById('formStatus');
+  quoteForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
+    const t = {
+      sending: lang === 'en' ? translations.en['contact.form.sending'] : 'Envoi en cours...',
+      success: lang === 'en' ? translations.en['contact.form.success'] : 'Merci, votre demande a bien été reçue. Nous vous recontactons rapidement.',
+      error: lang === 'en' ? translations.en['contact.form.error'] : "Échec de l'envoi. Merci de nous appeler ou d'écrire sur WhatsApp."
+    };
+    formStatus.className = 'form-status';
+    formStatus.style.display = 'block';
+    formStatus.style.color = 'var(--sand)';
+    formStatus.textContent = t.sending;
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/lemine@tijariya.mr', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(quoteForm)
+      });
+      if (!res.ok) throw new Error('Request failed');
+      formStatus.textContent = t.success;
+      formStatus.classList.add('success');
+      quoteForm.reset();
+    } catch (err) {
+      formStatus.textContent = t.error;
+      formStatus.classList.add('error');
+    }
+  });
+</script>
+
+</body>
+</html>
